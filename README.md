@@ -19,6 +19,7 @@ https://www.linkedin.com/posts/nbeel-al-natsheh_eventify-flutter-firebase-activi
 
 ## 🚀 How to Run the Project
 1. Clone the repository:
+https://github.com/nabel2003/eventify_project.git
 2. Install dependencies:
    `flutter pub get`
 3. **Important:** To run this app, you will need to connect it to your own Firebase project by adding your own `google-services.json` file in `android/app/`.
